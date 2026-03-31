@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Elite Fuel</title>
+</head>
+<body style="background:black;color:white;text-align:center;margin-top:100px;font-family:Arial;">
+<h1>Elite Fuel 🔥</h1>
+<p>Your website is now live</p>
+</body>
+</html>
